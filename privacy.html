@@ -183,7 +183,7 @@ footer .fine{grid-column:1/-1;border-top:1px solid #2f4350;padding-top:18px;font
 <h2>What we collect</h2>
 <p>When you send the quote form we receive what you type into it: your name, phone number, email if you give one, town, province, the job you need, where the tank is and any notes. We also record which page you sent it from.</p>
 <h2>What we do with it</h2>
-<p>We pass your request to independent oil tank installers who serve your area so they can contact you with a quote. Participating installers pay us for referrals. We do not give your details to anyone else for marketing.</p>
+<p>Your request comes to us. We send it to independent oil tank installers who serve your area so they can contact you with a quote. If we do not have an installer for your area yet, we will tell you. Installers may pay us for referrals. We do not give your details to anyone else for marketing.</p>
 <h2>Services that handle the information</h2>
 <ul><li><b>Formspree</b> processes the form and delivers your request to us.</li><li><b>Google Analytics</b> counts visits and shows which pages people use. It sets cookies. You can block it with your browser settings or Google's <a href="https://tools.google.com/dlpage/gaoptout" rel="nofollow noopener" target="_blank">opt-out add-on</a>.</li></ul>
 <p>These companies may store information outside Canada.</p>
@@ -197,7 +197,7 @@ footer .fine{grid-column:1/-1;border-top:1px solid #2f4350;padding-top:18px;font
 <div><h4>Provinces</h4><ul><li><a href="/nova-scotia">Nova Scotia</a></li><li><a href="/new-brunswick">New Brunswick</a></li><li><a href="/pei">Prince Edward Island</a></li><li><a href="/newfoundland">Newfoundland and Labrador</a></li></ul></div>
 <div><h4>Towns</h4><ul><li><a href="/oil-tank-replacement-halifax">Halifax</a></li><li><a href="/oil-tank-replacement-truro">Truro</a></li><li><a href="/oil-tank-replacement-sydney">Sydney</a></li><li><a href="/oil-tank-replacement-moncton">Moncton</a></li><li><a href="/oil-tank-replacement-fredericton">Fredericton</a></li><li><a href="/oil-tank-replacement-saint-john">Saint John</a></li><li><a href="/oil-tank-replacement-charlottetown">Charlottetown</a></li><li><a href="/oil-tank-replacement-summerside">Summerside</a></li><li><a href="/oil-tank-replacement-st-johns">St. John&#x27;s</a></li><li><a href="/oil-tank-replacement-corner-brook">Corner Brook</a></li></ul></div>
 <div><h4>Contact</h4><ul><li><a href="mailto:info@atlanticoiltank.ca">info@atlanticoiltank.ca</a></li><li style="color:#b8c6cc">Installers: email us to receive tank jobs in your area.</li></ul><h4 style="margin-top:22px">Guides</h4><ul><li><a href="/oil-tank-insurance-age">Insurance &amp; tank age</a></li><li><a href="/oil-tank-removal-heat-pump">Removing a tank after a heat pump</a></li><li><a href="/oil-tank-replacement-cost">Oil tank replacement cost</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/photo-credits">Photo credits</a></li></ul></div>
-<p class="fine">Atlantic Oil Tank is a referral service, not a contractor. We do not install, remove or inspect tanks ourselves. Participating installers are independent businesses that pay us for referrals. Always confirm an installer's licence and insurance before work begins. &copy; 2026 Atlantic Oil Tank.</p>
+<p class="fine">Atlantic Oil Tank is a referral service, not a contractor. We do not install, remove or inspect tanks ourselves. Installers are independent businesses and may pay us for referrals. Always confirm an installer's licence and insurance before work begins. &copy; 2026 Atlantic Oil Tank.</p>
 </div></footer>
 <script>
 (function(){
@@ -219,7 +219,7 @@ footer .fine{grid-column:1/-1;border-top:1px solid #2f4350;padding-top:18px;font
     fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
       .then(function(r){
         if(r.ok){ f.reset(); if(sp) sp.value=location.pathname; lk && lk();
-          m.textContent='Thank you, your request was received. We will pass it to an installer who serves your area, and they will contact you directly.'; }
+          m.textContent='Thank you, your request was received. We will look for an installer who serves your area. If we do not have one yet, we will tell you.'; }
         else { throw new Error('bad'); }
       })
       .catch(function(){ m.textContent='Sorry, your request did not go through. Please try again, or email info@atlanticoiltank.ca.'; })
